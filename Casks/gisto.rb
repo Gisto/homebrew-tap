@@ -1,9 +1,9 @@
 cask "gisto" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2.20.0"
-  sha256 arm:   "434cbf48edf6d6a39e6b8dd714c9a320049953e3f0f55bd4c9815fc821abb507",
-         intel: "f7a476be564bea22e429ed94a73704ad73df90a5a5ae2dc07b6b56e61e67e014"
+  version "2.20.1"
+  sha256 arm:   "d686483a19192e8c879f2ff100578c01ce411564f60ee8aca4049ebee41742ff",
+         intel: "216a8db918d219afce758c6aa1b6bef214c1d7e616396df0a45cf5241a840b1e"
 
   url "https://github.com/Gisto/Gisto/releases/download/v#{version}/Gisto_#{version}_#{arch}.dmg"
   name "Gisto"
